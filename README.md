@@ -2,7 +2,7 @@
 
 <p align="center"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-d3261d?style=flat-square&labelColor=14130f"> <img alt="Plain C99" src="https://img.shields.io/badge/plain-C99-1c4a9c?style=flat-square&labelColor=14130f"> <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-none-f2c61b?style=flat-square&labelColor=14130f"> <img alt="Mondrian v1.0" src="https://img.shields.io/badge/Mondrian-v1.0-cdc9be?style=flat-square&labelColor=14130f"></p>
 
-<p align="center"><b><a href="https://ibelinp.github.io/mondrian-vocoder-demo/">Listen</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/ibelinp/mondrian-vocoder-demo/releases/latest">Mac app</a></b> &nbsp;·&nbsp; <b><a href="docs/using_mondrian.md">Use it in your program</a></b> &nbsp;·&nbsp; <b><a href="docs/waveform.md">The signal</a></b> &nbsp;·&nbsp; <b><a href="docs/results.md">Results</a></b> &nbsp;·&nbsp; <b><a href="https://hamdv.rfcake.com">Who is on</a></b></p>
+<p align="center"><b><a href="https://ibelinp.github.io/mondrian-vocoder-demo/">Listen</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/ibelinp/mondrian-vocoder-demo/releases/latest">Mac app</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/hb9tih/Horizon-FREEDV/releases/latest">On the air with Windows</a></b> &nbsp;·&nbsp; <b><a href="docs/using_mondrian.md">Use it in your program</a></b> &nbsp;·&nbsp; <b><a href="docs/waveform.md">The signal</a></b> &nbsp;·&nbsp; <b><a href="docs/results.md">Results</a></b> &nbsp;·&nbsp; <b><a href="https://hamdv.rfcake.com">Who is on</a></b></p>
 
 <p align="center"><b>M</b>ulticarrier <b>O</b>FDM <b>N</b>eural <b>D</b>igital <b>R</b>adio with an <b>I</b>ntegrated <b>A</b>utoencoder <b>N</b>etwork</p>
 
@@ -315,6 +315,12 @@ load it. On the air, old and new stations work together.
 
 Mondrian is still young: the signal and the weights may change, and any change that
 breaks compatibility gets a new signal number.
+
+## On the air with Windows
+
+[Horizon FREEDV](https://github.com/hb9tih/Horizon-FREEDV/releases/latest) by HB9TIH has Mondrian,
+next to RADE and the classic FreeDV modes. It is a Windows x64 app for
+your radio, and it shows Mondrian stations on [the live map](https://hamdv.rfcake.com).
 
 ## Hear it first
 
